@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Illustration of a landscaped home and rolling green hills">
+  <rect width="900" height="560" fill="#dcefc9"/>
+  <circle cx="700" cy="108" r="62" fill="#f1bf45"/>
+  <path d="M0 330Q150 145 325 330T670 280T900 310V560H0Z" fill="#3e7943"/>
+  <path d="M0 405Q185 245 370 408T690 360T900 390V560H0Z" fill="#85b853"/>
+  <path d="M0 505Q240 360 430 495T900 465V560H0Z" fill="#315e36"/>
+  <path d="M95 555Q250 410 403 542T740 470" fill="none" stroke="#eadab0" stroke-width="34" stroke-linecap="round"/>
+  <rect x="347" y="245" width="185" height="150" rx="8" fill="#fffaf0"/>
+  <path d="M315 255l126-116 125 116z" fill="#285a35"/>
+  <rect x="418" y="315" width="42" height="80" rx="4" fill="#a66a3f"/>
+  <rect x="620" y="236" width="18" height="152" fill="#76512f"/>
+  <circle cx="629" cy="190" r="68" fill="#326a39"/>
+  <rect x="175" y="282" width="14" height="115" fill="#76512f"/>
+  <circle cx="182" cy="244" r="52" fill="#2e6839"/>
+</svg>
